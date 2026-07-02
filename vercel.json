@@ -3,6 +3,6 @@
     { "path": "/api/sync", "schedule": "0 0 * * *" }
   ],
   "functions": {
-    "app/api/sync/route.ts": { "maxDuration": 300, "memory": 2048 }
+    "app/api/sync/route.ts": { "maxDuration": 300 }
   }
 }
